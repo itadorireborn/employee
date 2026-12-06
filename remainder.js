@@ -26,7 +26,7 @@ Management Team
   MailApp.sendEmail({
     to: employeeEmail,
     subject: subject,
-    body: message,
+    body: message-anusha,
     name: "Management Team"
   });
 
